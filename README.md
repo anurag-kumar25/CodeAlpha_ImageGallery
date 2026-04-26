@@ -1,6 +1,6 @@
 # CodeAlpha_ImageGallery
 
-A responsive **Image Gallery** built with pure HTML, CSS, and JavaScript — Task 1 of the CodeAlpha Web Development Internship.
+A responsive **Image Gallery** built with pure HTML, CSS, and JavaScript — Task 1 of the CodeAlpha Frontend Development Internship.
 
 ## ✨ Features
 
@@ -44,4 +44,4 @@ Open `index.html` in your browser to see the gallery in action.
 
 ---
 
-Made with ❤️ for **CodeAlpha Web Development Internship**
+Made with ❤️ for **CodeAlpha Frontend Development Internship**
